@@ -1,1 +1,3 @@
 
+root@22bd3fe84156:/var/cache/bind# dnssec-dsfromkey Kl2-3.ephec-ti.be.+013+04770.key
+l2-3.ephec-ti.be. IN DS 4770 13 2 A4708440FEB62C65D79C6194F6ECBD4543D98B5737C21A3A1B699F5F67BE65F1
